@@ -18,3 +18,9 @@ Welcome to the unicorn wiki!
 
 6.登录注册页面有点丑，想改成一个大背景图，上面是个表单的（https://passport.hupu.com/pc/login?project=nba&from=pc）（有剩余时间改一下）
 
+#近期一直改bug
+2018/12/26
+
+支付宝支付（缺少真实key用来模拟）
+
+交易记录（会员的、后台的）
